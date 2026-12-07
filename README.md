@@ -41,7 +41,7 @@ Needs Python 3.9 to 3.12 with tkinter, or conda. Open the `mac` folder and doubl
 4. `4 Evaluate.command`
 5. `5 Use as mouse.command` to use it with the last setup
 
-Allow Terminal under System Settings, Privacy and Security, for both Camera and Accessibility.
+If the launchers do not open after downloading from GitHub, run `chmod +x mac/*.command mac/_run.sh` once in Terminal. Allow Terminal under System Settings, Privacy and Security, for both Camera and Accessibility.
 
 The port only replaces the Windows cursor, keyboard and camera calls with macOS equivalents (Quartz events in place of SendInput). The pipeline, features, models and evaluation code are the same.
 
