@@ -1,4 +1,4 @@
-# Finger Gun Mouse
+# G.U.N: Gesture User Navigation
 
 Control the mouse cursor with a finger gun and a normal webcam. Point your index finger to aim, fold your thumb to click. The real mouse keeps working at the same time.
 
